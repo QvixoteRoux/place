@@ -12,7 +12,7 @@ const LeaderboardManager = require("./util/LeaderboardManager");
 const UserActivityManager = require("./util/UserActivityManager");
 const ModuleManager = require("./util/ModuleManager");
 const PixelNotificationManager = require("./util/PixelNotificationManager");
-const JavaScriptProcessor = require("./util/JavaScriptProcessor");
+// const JavaScriptProcessor = require("./util/JavaScriptProcessor");
 const ChangelogManager = require("./util/ChangelogManager");
 const User = require("./models/user");
 const fs = require("fs");
@@ -118,8 +118,8 @@ mongoose.connection.once('connected', () => {
 });
 
 // Process JS
-app.javascriptProcessor = new JavaScriptProcessor(app);
-app.javascriptProcessor.processJavaScript();
+// app.javascriptProcessor = new JavaScriptProcessor(app);
+// app.javascriptProcessor.processJavaScript();
 
 app.stopServer = () => {
     if(app.server.listening) {
